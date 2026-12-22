@@ -55,16 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "6 Principles of Persuasion.md",
+                "file": "Schema Therapy.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "6 Principles of Persuasion"
+              "title": "Schema Therapy"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -98,7 +98,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "complim",
+                "query": "",
                 "matchingCase": true,
                 "explainSearch": false,
                 "collapseAll": true,
@@ -119,8 +119,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -215,8 +214,16 @@
       "obsidian42-brat:BRAT": false
     }
   },
-  "active": "f8acd46dcbe29dba",
+  "active": "d8b9dec15bcd6fcd",
   "lastOpenFiles": [
+    "Schema Therapy.md",
+    "Trauma Assessment - ABCDE.md",
+    "CPR.md",
+    "Doughnut_economic_model.jpg",
+    "A Person's Aftertaste.md",
+    "Human Needs.md",
+    "6 Human Needs.md",
+    "6 Principles of Persuasion.md",
     "Stranger Conversation Framework.md",
     "Third Image in Photography.md",
     "5 Levels of Delegation.md",
@@ -234,16 +241,8 @@
     "Self Compassion Message.md",
     "Mental Models.md",
     "Parkinson's Law.md",
-    "Doughnut_economic_model.jpg",
     "Symptoms of Withdrawal.md",
     "Addiction Assessment.md",
-    "Psycho-Analytic Theory.md",
-    "A Person's Aftertaste.md",
-    "6 Human Needs.md",
-    "Human Needs.md",
-    "Satisfiers of Human Needs.md",
-    "Jevon's Paradox.md",
-    "Belief Systems.md",
     "Overton_Window.png",
     "Solution Meta Modal.png",
     "IFS_System.jpg",
